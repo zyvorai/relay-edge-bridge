@@ -1,3 +1,3 @@
 module relay-edge-console-nogo
 
-go 1.23
+go 1.27.5
