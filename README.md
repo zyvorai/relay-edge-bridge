@@ -10,6 +10,8 @@
 
 </div>
 
+**Speak Modbus and MQTT on one side, plain HTTP events on the other, and lose nothing in between outages.**
+
 Relay Edge converts physical and IoT protocols into a CloudEvents-compatible envelope, spools events on disk during WAN loss, forwards them to any Relay-compatible HTTP endpoint, and translates normalized actions back to devices.
 
 ## Quickstart
@@ -58,19 +60,14 @@ The base module is **stdlib-only** and builds without downloading dependencies.
 
 ## How it works
 
-```text
- PLC / sensor / camera / gateway
-            |
-   Modbus / MQTT / OPC-UA / HTTP
-            |
-       relay-edge
-   normalize + spool + actions
-            |
-  CloudEvents-compatible HTTP
-            |
-          Relay
-            |
- workflow / AI / humans / APIs
+```mermaid
+flowchart LR
+  D([PLC · sensor · camera · gateway]) -- "Modbus / MQTT / OPC-UA / HTTP" --> E[relay-edge<br/>normalize + actions]
+  E <--> S[(disk spool)]
+  E -- "CloudEvents-compatible HTTP" --> R[Relay]
+  R --> W([workflow · AI · humans · APIs])
+  R -. normalized actions .-> E
+  E -. write to device .-> D
 ```
 
 Relay stays generic (durability, routing, retry, replay); Relay Edge owns the protocol side. [Why they are separate](docs/guide.md#why-a-separate-project)
