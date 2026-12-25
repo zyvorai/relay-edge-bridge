@@ -275,6 +275,8 @@ and has been exercised end-to-end with the included Modbus and MQTT simulators p
 
 ## License model
 
+**Free, with no order** ([Relay Edge Bridge Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+
 License: **Zyvor Production Licence v2.0** for the core, adapters and simulators. A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order (see [pricing](https://zyvor.dev/pricing)). Enterprise fleet management, policy packs, signed device catalogs and long-term support remain commercial products. Support from USD 8-18 per device per year (INR 793-1,784 incl. GST in India), USD 5,000 (INR 495,600) annual minimum; buy / get a quote at [zyvor.dev/buy](https://zyvor.dev/buy). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo.
 
 ## Repository relationship
