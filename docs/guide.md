@@ -2,7 +2,7 @@
 
 Running without Docker, the event and action formats, configuration and deployment.
 
-[Back to the README](../README.md)
+[Back to the README](https://github.com/zyvorai/relay-edge-bridge/blob/main/README.md)
 
 ## Why a separate project?
 
