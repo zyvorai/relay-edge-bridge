@@ -77,7 +77,7 @@ Relay stays generic (durability, routing, retry, replay); Relay Edge owns the pr
 | Topic | Pages |
 |---|---|
 | Use | [Guide](docs/guide.md) · [Configuration](docs/guide.md#configuration) · [Actions](docs/guide.md#actions) |
-| Deploy | [Kubernetes](deploy/k8s) (`kubectl apply -k deploy/k8s`; replace the sample URL, device IPs and NetworkPolicy first) · [Linux service](docs/guide.md#bare-linux--industrial-pc) |
+| Deploy | [Kubernetes](deploy/k8s) (`docker build -f deploy/docker/Dockerfile -t relay-edge-bridge:local .` and load or push it, then `kubectl apply -k deploy/k8s`; replace the sample URL, device IPs and NetworkPolicy first) · [Linux service](docs/guide.md#bare-linux--industrial-pc) |
 | Design | [Architecture](docs/architecture.md) · [Security defaults](docs/guide.md#security-defaults) |
 | Project | [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) |
 

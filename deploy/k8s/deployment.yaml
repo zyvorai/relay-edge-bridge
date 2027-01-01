@@ -18,7 +18,9 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: relay-edge
-          image: ghcr.io/zyvorai/relay-edge:latest
+          # No image is published for this project. Build deploy/docker/Dockerfile and
+          # point this at your registry. ghcr.io/zyvorai/relay-edge is a different product.
+          image: relay-edge-bridge:local
           args: ["-config", "/etc/relay-edge/config.json"]
           ports:
             - {name: http, containerPort: 8080}
