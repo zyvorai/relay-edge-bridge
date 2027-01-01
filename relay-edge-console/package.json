@@ -10,7 +10,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.3.3",
+    "next": "^16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -23,5 +23,11 @@
     "eslint-config-next": "16.3.3",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "js-yaml": "4.3.3",
+    "cross-spawn": "7.1.1",
+    "sharp": "0.35.5",
+    "source-map-js": "1.2.2"
   }
 }
